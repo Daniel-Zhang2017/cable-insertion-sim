@@ -34,6 +34,13 @@ cable-insertion-sim/
 │       └── meshes/
 └── sc_insertion_urdf_ik.py      # PyKDL URDF IK + linear trajectory pick-and-insert script
 ```
+## Video demo
+
+### a bad try but good start (fine-tune later)
+
+
+https://github.com/user-attachments/assets/bf838496-0e84-40a7-bfde-c0b17aefe790
+
 
 ## Setup & Quick Start
 
