@@ -21,20 +21,20 @@ PLUG_WORLD = PyKDL.Vector(0.22, -0.12, 0.76)
 PORT_WORLD = PyKDL.Vector(0.50, 0.12, 0.76)
 HOME_WORLD = PyKDL.Vector(0.25, 0.0, 1.05)
 
-SAFE_HEIGHT = 0.08
-GRASP_Z_OFFSET = 0.040   # 抓取高度相对 PLUG_WORLD 的 Z 偏移（米）
-INSERT_Z_OFFSET = 0.040  # 插入高度相对 PORT_WORLD 的 Z 偏移（米）
+SAFE_HEIGHT = 0.06
+GRASP_Z_OFFSET = 0.03# 抓取高度相对 PLUG_WORLD 的 Z 偏移（米）
+INSERT_Z_OFFSET = 0.04  # 插入高度相对 PORT_WORLD 的 Z 偏移（米）
 
-CART_STEP_M = 0.003
-STEP_DT = 0.02
+CART_STEP_M = 0.0015
+STEP_DT = 0.035
 
 # tool0 +Z 垂直朝下 (-Z_base)；第3个 yaw 角用于调整指尖朝向
 GRASP_RPY = (math.pi, 0.0, math.pi / 2)
 # tool0 到夹爪指尖抓取中心的偏移（米），请根据实际模型高度微调
-TCP_OFFSET = PyKDL.Vector(0.0, 0.0, 0.15)
+TCP_OFFSET = PyKDL.Vector(0.0, 0.0, 0.16)
 
 GRIP_OPEN = 0
-GRIP_CLOSE = 0.5
+GRIP_CLOSE = 0.62
 
 MAX_IK_ERR_M = 0.005
 MAX_ROT_ERR_RAD = 0.15

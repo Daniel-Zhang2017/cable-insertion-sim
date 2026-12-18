@@ -115,7 +115,8 @@ python3 "$ROOT/sim/dh_ag95/attach_gripper.py" \
 echo "Opening Gazebo. Arm: ${UR_TYPE} with a DH AG95 gripper. Plug and port use the SC meshes."
 echo "The gripper opens and closes on its own. Hold a finger angle (0 to 0.62 rad) with:"
 echo "  ros2 topic pub /gripper_cmd std_msgs/msg/Float64 \"{data: 0.3}\" --once"
-ros2 launch ros_gz_sim gz_sim.launch.py gz_args:="-r ${WORLD}" &
+ros2 launch ros_gz_sim gz_sim.launch.py \
+  gz_args:="-r --physics-engine gz-physics-bullet-featherstone-plugin ${WORLD}" &
 launch_pid=$!
 
 spawned=0
